@@ -1,0 +1,2 @@
+"""Swiss relocation data platform."""
+

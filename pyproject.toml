@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swiss-relocation-data-platform"
+version = "0.1.0"
+description = "Zero-cost data engineering project for Swiss relocation analytics."
+requires-python = ">=3.10"
+dependencies = [
+  "duckdb>=1.0.0",
+  "pandas>=2.2.0",
+  "requests>=2.32.0",
+  "streamlit>=1.58.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.5.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
